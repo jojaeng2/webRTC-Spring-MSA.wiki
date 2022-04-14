@@ -129,7 +129,7 @@ Version that allows socket connection without JWTtoken
 >>```
 > Check channelId output from spring server 
 >> <img width="556" alt="image" src="https://user-images.githubusercontent.com/76645095/163330824-f6f1862d-e4d1-4d97-8a4b-bed7ebc5d776.png">
-> User channelId in React Code
+> Use channelId in React Code
 >> ```JavaScript
 >> import React, { useEffect, useState } from 'react'
 >> import {over} from 'stompjs';
