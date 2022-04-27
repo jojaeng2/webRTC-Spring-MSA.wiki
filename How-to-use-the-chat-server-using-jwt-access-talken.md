@@ -3,6 +3,8 @@
 ## Summary  
 How to use the chat application with jwt access token in webrtc v0.5  
 
+## Web socket STOMP communication structure
+![image](https://user-images.githubusercontent.com/76645095/165500463-27ef62d1-afb6-4e0e-920a-503f8764b322.png)
 ## WebSocket Stomp API Preview
 |Method|URL|Purpose|
 |:---:|:---:|:---:|
